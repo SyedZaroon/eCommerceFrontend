@@ -61,6 +61,7 @@ const VariantPicker = ({ model = "" }) => {
    setSearchParams(newParams);
  }, [model]);
 
+  
 
   return (
     <div className={styles["variant-box"]}>
